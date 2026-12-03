@@ -1,0 +1,16 @@
+.{
+    .name = .deutschland_krankenversichertenn,
+    .version = "0.1.0",
+    .fingerprint = 0x05478962abd36bf7, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}

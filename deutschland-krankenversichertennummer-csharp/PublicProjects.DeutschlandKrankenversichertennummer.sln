@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.DeutschlandKrankenversichertennummer", "src\PublicProjects.DeutschlandKrankenversichertennummer\PublicProjects.DeutschlandKrankenversichertennummer.csproj", "{5AD94586-3A0B-5C8E-A078-76E7B2F76917}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.DeutschlandKrankenversichertennummer.Tests", "tests\PublicProjects.DeutschlandKrankenversichertennummer.Tests\PublicProjects.DeutschlandKrankenversichertennummer.Tests.csproj", "{8CC73EAF-AC35-52D3-B4D2-88F5945B30A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5AD94586-3A0B-5C8E-A078-76E7B2F76917}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AD94586-3A0B-5C8E-A078-76E7B2F76917}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AD94586-3A0B-5C8E-A078-76E7B2F76917}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AD94586-3A0B-5C8E-A078-76E7B2F76917}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CC73EAF-AC35-52D3-B4D2-88F5945B30A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CC73EAF-AC35-52D3-B4D2-88F5945B30A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CC73EAF-AC35-52D3-B4D2-88F5945B30A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CC73EAF-AC35-52D3-B4D2-88F5945B30A1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB3D189E-2747-56C3-A6E4-6CD71403FFDD}
+	EndGlobalSection
+EndGlobal
