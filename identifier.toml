@@ -1,0 +1,31 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "deutschland-krankenversichertennummer"
+crate = "deutschland-krankenversichertennummer"
+owner_team = "publicprojects-io/deutschland-krankenversichertennummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["A123456780", "ok"],
+    ["A123456781", "checksum"],
+    ["A12345678", "length"],
+]
+
+[country]
+name = "Deutschland"
+name_en = "Germany"
+iso = "DE"
+
+[identifier]
+name = "Krankenversichertennummer (KVNR)"
+name_en = "Health Insurance Number (KVNR)"
+reference_title = "Krankenversichertennummer"
+reference_url = "https://de.wikipedia.org/wiki/Krankenversichertennummer"
+description = "Lifelong federal health-insurance identifier: one random uppercase letter followed by eight random digits and a Luhn check digit, carried on the electronic health card (elektronische Gesundheitskarte, eGK)."
+where_found = "German electronic health insurance card (eGK), insurer correspondence, and prescriptions."
+format = "a random capital letter followed by eight random digits and a Luhn check digit."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateDeutschlandKrankenversichertennummer"

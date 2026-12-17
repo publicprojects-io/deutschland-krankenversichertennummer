@@ -1,0 +1,51 @@
+{
+  "identifier": "deutschland-krankenversichertennummer",
+  "crate": "deutschland-krankenversichertennummer",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "A123456780",
+      "expected": "Ok",
+      "compact": "A123456780"
+    },
+    {
+      "id": "TV-2",
+      "input": "A123456781",
+      "expected": "Checksum",
+      "compact": "A123456781"
+    },
+    {
+      "id": "TV-3",
+      "input": "A12345678",
+      "expected": "Length",
+      "compact": "A12345678"
+    },
+    {
+      "id": "TV-4",
+      "input": "0123456780",
+      "expected": "Structure",
+      "compact": "0123456780"
+    },
+    {
+      "id": "TV-5",
+      "input": "§123456780",
+      "expected": "Characters",
+      "compact": "§123456780"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "A123456780",
+      "compact": "A123456780"
+    }
+  ]
+}
