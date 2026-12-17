@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/deutschland-krankenversichertennummer-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Health Insurance Number (KVNR) of Germany: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

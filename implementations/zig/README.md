@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `deutschland_krankenversichertennummer`:
 
 ```sh
-zig fetch --save=deutschland_krankenversichertennummer https://github.com/publicprojects-io/deutschland-krankenversichertennummer/releases/download/implementations/zig/v0.1.0/deutschland-krankenversichertennummer-with-zig-0.1.0.tar.gz
+zig fetch --save=deutschland_krankenversichertennummer https://github.com/publicprojects-io/deutschland-krankenversichertennummer/releases/download/implementations/zig/v0.1.1/deutschland-krankenversichertennummer-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

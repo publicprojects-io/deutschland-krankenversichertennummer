@@ -1,7 +1,7 @@
 ---
 title: "Specification: Health Insurance Number (KVNR) (Germany)"
 identifier: deutschland-krankenversichertennummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Health Insurance Number (KVNR) — Krankenversichertennummer (KVNR) |
 | Country | Germany (Deutschland), ISO 3166 code `DE` |
 | Slug | `deutschland-krankenversichertennummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`deutschland-krankenversichertennummer`](https://github.com/publicprojects-io/deutschland-krankenversichertennummer/tree/main/implementations/rust) (Rust) |
 

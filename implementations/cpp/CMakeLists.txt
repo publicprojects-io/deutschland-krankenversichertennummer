@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(deutschland_krankenversichertennummer
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Health Insurance Number (KVNR) of Germany"
   HOMEPAGE_URL "https://github.com/publicprojects-io/deutschland-krankenversichertennummer/tree/main/implementations/cpp"
   LANGUAGES CXX)
